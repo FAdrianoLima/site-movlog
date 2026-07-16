@@ -1,0 +1,389 @@
+.interno {
+  width: 100%;
+  max-width: 90rem;
+  margin: auto;
+  padding: 0 2rem;
+}
+
+.internoColumn {
+  width: 100%;
+  max-width: 90rem;
+  margin: auto;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 100vh;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  padding: 8rem 0 5rem;
+  overflow: hidden;
+}
+
+.hero .interno {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 5rem;
+}
+
+.heroText span,
+.tag {
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  font-weight: 700;
+  color: #572aa1;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 6vw, 5.8rem);
+  line-height: 0.95;
+  margin: 2rem 0;
+  color: #111;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #666;
+  max-width: 600px;
+}
+
+.hero a {
+  display: inline-flex;
+  margin-top: 2rem;
+  padding: 1rem 2rem;
+  background: #572aa1;
+  color: #fff;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.hero a:hover {
+  transform: translateY(-4px);
+  background: #8438ff;
+}
+
+.hero img {
+  width: 100%;
+  border-radius: 28px;
+  object-fit: cover;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.12);
+}
+
+/* HISTORIA */
+
+.historia {
+  padding: 10rem 0;
+  background: #fff;
+}
+
+.historia .interno {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+}
+
+.historia h2,
+.diferenciais h2,
+.processo h2,
+.valores h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1;
+  margin-top: 1rem;
+  color: #111;
+}
+
+.texto p {
+  font-size: 1.1rem;
+  line-height: 1.9;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+/* DIFERENCIAIS */
+
+.diferenciais {
+  background: #f7f7f8;
+  padding: 8rem 0;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-top: 4rem;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 26px;
+  padding: 2rem;
+  transition: 0.35s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #8438ff;
+  box-shadow: 0 20px 40px rgba(87, 42, 161, 0.1);
+}
+
+.card span {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #572aa1;
+}
+
+.card h3 {
+  font-size: 1.4rem;
+  margin: 1.5rem 0 0.8rem;
+  color: #111;
+}
+
+.card p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* ESTRUTURA */
+
+.estrutura {
+  padding: 10rem 0;
+  background: #fff;
+}
+
+.estrutura .interno {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 6rem;
+}
+
+.estrutura img {
+  width: 100%;
+  border-radius: 28px;
+}
+
+.estrutura h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1;
+  margin: 1.5rem 0;
+}
+
+.estrutura p {
+  color: #666;
+  line-height: 1.8;
+}
+
+.estrutura ul {
+  padding: 0;
+  margin-top: 2rem;
+  list-style: none;
+}
+
+.estrutura li {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #eee;
+  color: #444;
+}
+
+/* PROCESSO */
+
+.processo {
+  padding: 8rem 0;
+  background: #f7f7f8;
+}
+
+.timeline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-top: 4rem;
+}
+
+.timeline div {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 24px;
+  border: 1px solid #eee;
+  transition: 0.3s;
+}
+
+.timeline div:hover {
+  transform: translateY(-8px);
+}
+
+.timeline span {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #8438ff;
+}
+
+.timeline h3 {
+  margin: 1rem 0;
+  color: #111;
+}
+
+.timeline p {
+  color: #666;
+  line-height: 1.6;
+}
+
+/* NUMEROS */
+
+.numeros {
+  background: #572aa1;
+  padding: 6rem 0;
+}
+
+.numeros .interno {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.numeros div {
+  text-align: center;
+  color: #fff;
+}
+
+.numeros strong {
+  display: block;
+  font-size: 3.5rem;
+  line-height: 1;
+}
+
+.numeros span {
+  display: block;
+  margin-top: 1rem;
+  opacity: 0.8;
+}
+
+/* VALORES */
+
+.valores {
+  padding: 10rem 0;
+  background: #fff;
+  text-align: center;
+}
+
+.valores > div > p {
+  max-width: 700px;
+  margin: 2rem auto;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  color: #666;
+}
+
+.valorGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 4rem;
+}
+
+.valorGrid div {
+  padding: 3rem;
+  border-radius: 28px;
+  background: #f7f7f8;
+}
+
+.valorGrid h3 {
+  font-size: 2rem;
+  color: #111;
+}
+
+.valorGrid p {
+  color: #666;
+  line-height: 1.7;
+}
+
+/* CTA */
+
+.cta {
+  background: #0f0f12;
+  color: #fff;
+  padding: 10rem 2rem;
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: clamp(3rem, 7vw, 6rem);
+  line-height: 0.95;
+  margin: 0;
+}
+
+.cta p {
+  color: #aaa;
+  font-size: 1.2rem;
+  margin: 2rem auto;
+}
+
+.cta a {
+  display: inline-flex;
+  padding: 1rem 2.5rem;
+  background: #8438ff;
+  border-radius: 999px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.cta a:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(132, 56, 255, 0.3);
+}
+
+/* MOBILE */
+
+@media (max-width: 1000px) {
+  .hero .interno,
+  .historia .interno,
+  .estrutura .interno {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .timeline {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .numeros .interno {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding-top: 7rem;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .cards,
+  .timeline,
+  .numeros .interno,
+  .valorGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .historia,
+  .estrutura,
+  .valores {
+    padding: 6rem 0;
+  }
+}
